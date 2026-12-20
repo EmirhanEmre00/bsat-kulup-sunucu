@@ -1,0 +1,2 @@
+*/5 * * * * /home/emir/kulup-sunucu/duyuru.sh
+-rwxr-xr-x 1 emir emir 546 Dec 20 20:33 duyuru.sh

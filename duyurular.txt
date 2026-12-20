@@ -1,0 +1,4 @@
+22 Aralık: GDG on Campus Sakarya Tanışma Etkinliği – Hem birbirimizi tanıyalım hem de bu dönem kulüp olarak neler yapmayı planladığımızı konuşalım. Sizin de aklınızda bir etkinlik fikri varsa beraber değerlendirelim.
+24 Aralık: Data Engineering 101 Workshop – “Data Engineering alanına nereden başlayacağımı bilmiyorum” diyorsanız bu workshop tam size göre. Birlikte örnek bir veri setini alıp temizleyeceğiz ve veritabanına aktaracağız.
+26 Aralık: Google Cloud ve AWS Üzerine Kariyer Söyleşisi – Bulut bilişim alanında kariyer yapmak isteyenlerle Google Cloud ve AWS tarafında hangi becerilere ihtiyaç duyulduğunu ve ilk projemizi nasıl seçebileceğimizi konuşacağız.
+28 Aralık: SAÜ Espor Kulübü Büyük Ödüllü LoL Turnuvası – Bu sefer de Sihirdar Vadisi’nde buluşuyoruz! SAÜ Espor Kulübünün Riot sponsorluğunda düzenleyeceği League of Legends turnuvasında büyük ödül için mücadele etmek istiyorsan takımını kur, seni de bekliyoruz.
