@@ -1,0 +1,2 @@
+drwxrwxr-x 2 emir kulup 4096 Dec 20 20:26 /srv/kulup
+kulup:x:1002:emir
